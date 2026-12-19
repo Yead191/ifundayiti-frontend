@@ -24,6 +24,7 @@ export function ApplicationProgress({ status, lang }: ApplicationProgressProps) 
     underReview: t.StepUnderReview,
     approved: t.StepApproved,
     finalist: t.StepFinalist,
+    top3: t.StepTop3,
     winner: t.StepWinner,
   };
 

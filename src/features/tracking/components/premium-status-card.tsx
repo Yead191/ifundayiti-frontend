@@ -36,6 +36,7 @@ export function PremiumStatusCard({ applicant, lang }: PremiumStatusCardProps) {
       underReview: t.UnderReview,
       approved: t.Approved,
       finalist: t.Finalist,
+      top3: t.Top3,
       winner: t.Winner,
       rejected: t.Rejected,
       archived: t.Archived,

@@ -1153,8 +1153,9 @@
       "ProjectLabel": "Pwojè:",
       "Submitted": "Soumèt",
       "UnderReview": "An revizyon",
-      "Approved": "Apwouve",
-      "Finalist": "Finalis",
+      "Approved": "Top 10 Aplikan",
+      "Finalist": "Top 5 Finalis",
+      "Top3": "Top 3 Finalis",
       "Winner": "Gayan sibvansyon",
       "Rejected": "Pa chwazi",
       "Archived": "Achive",
@@ -1171,8 +1172,9 @@
       "Title": "Chemen aplikasyon an",
       "StepSubmitted": "Soumèt",
       "StepUnderReview": "An revizyon",
-      "StepApproved": "Apwouve",
-      "StepFinalist": "Finalis",
+      "StepApproved": "Top 10",
+      "StepFinalist": "Top 5",
+      "StepTop3": "Top 3",
       "StepWinner": "Akòde"
     },
     "Details": {

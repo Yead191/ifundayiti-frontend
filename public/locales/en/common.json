@@ -1153,8 +1153,9 @@
       "ProjectLabel": "Project:",
       "Submitted": "Submitted",
       "UnderReview": "Under Review",
-      "Approved": "Approved",
-      "Finalist": "Finalist",
+      "Approved": "Top 10 Applicants",
+      "Finalist": "Top 5 Finalists",
+      "Top3": "Top 3 Finalists",
       "Winner": "Grant Winner",
       "Rejected": "Not Selected",
       "Archived": "Archived",
@@ -1171,8 +1172,9 @@
       "Title": "Application Roadmap",
       "StepSubmitted": "Submitted",
       "StepUnderReview": "Under Review",
-      "StepApproved": "Approved",
-      "StepFinalist": "Finalist",
+      "StepApproved": "Top 10",
+      "StepFinalist": "Top 5",
+      "StepTop3": "Top 3",
       "StepWinner": "Awarded"
     },
     "Details": {

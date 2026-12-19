@@ -4,6 +4,7 @@ export type TApplicationStatus =
   | "approved"
   | "rejected"
   | "finalist"
+  | "top3"
   | "winner"
   | "archived";
 
@@ -53,7 +54,8 @@ export interface ApplicationTrackData {
 export const POSITIVE_STEPS = [
   { key: "submitted", label: "Submitted" },
   { key: "underReview", label: "Under Review" },
-  { key: "approved", label: "Approved" },
-  { key: "finalist", label: "Finalist" },
+  { key: "approved", label: "Top 10" },
+  { key: "finalist", label: "Top 5" },
+  { key: "top3", label: "Top 3" },
   { key: "winner", label: "Winner" },
 ];
