@@ -19,7 +19,7 @@ export async function ImpactFinalists({ lang }: { lang: string }) {
 
   // 2. Fetch finalists for this period
   const finalistsRes = await nextFetch(
-    `/application?applicationPeriod=${latestPeriod._id}&status=finalist&limit=4`,
+    `/application?applicationPeriod=${latestPeriod._id}&stage=finalists&limit=4`,
     { cache: "no-store" },
   );
   const finalists = finalistsRes.success ? finalistsRes.data || [] : [];

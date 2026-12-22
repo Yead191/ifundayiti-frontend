@@ -37,7 +37,8 @@ export default async function FinalistsPage({
   // 1. Concurrently fetch all periods and all finalists
   const [periodsRes, finalistsRes] = await Promise.all([
     nextFetch("/period", { cache: "no-store" }),
-    nextFetch("/application?status=finalist", { cache: "no-store" }),
+    // stage=finalists returns Top 5 + Top 3 applicants
+    nextFetch("/application?stage=finalists&limit=100", { cache: "no-store" }),
   ]);
 
   const periods = periodsRes.success ? periodsRes.data || [] : [];
